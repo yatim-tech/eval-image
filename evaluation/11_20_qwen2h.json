@@ -1,0 +1,132 @@
+{
+    "is_organic": false,
+    "task_id": "1b9dc393-71f9-4691-927e-b8681d295f5c",
+    "status": "success",
+    "model_id": "gradients-io-tournaments/Qwen-Image",
+    "ds": "person_1659172a-a53b-4272-ba06-1dd607b23808",
+    "account_id": "00000000-0000-0000-0000-000000000000",
+    "times_delayed": 0,
+    "hours_to_complete": 2,
+    "test_data": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/b92b40669f7baa65_test_data.zip?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175424Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=bfe4bd1fd73501a0c0fab1687b200d96d6cecd3ab369b13c68efb196154d4455",
+    "training_data": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/a567ada95b3a52cb_train_data.zip?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175433Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=a4ec80fd3b520ca525b75a86def432e65a2e878dfc0aaf219db3d4da1555f409",
+    "assigned_miners": null,
+    "miner_scores": null,
+    "training_repo_backup": null,
+    "created_at": "2026-02-20T17:53:30.456090Z",
+    "next_delay_at": "2026-02-20T17:53:30.471211Z",
+    "updated_at": "2026-02-20T23:04:03.295087Z",
+    "started_at": null,
+    "termination_at": "2026-02-20T19:53:30.456091Z",
+    "completed_at": null,
+    "task_type": "ImageTask",
+    "trained_model_repository": "gradients-io-tournaments/tournament-tourn_fa4363d682790bd4_20260219-1b9dc393-71f9-4691-927e-b8681d295f5c-5GNP9XWd",
+    "result_model_name": null,
+    "yarn_factor": null,
+    "image_text_pairs": [
+        {
+            "image_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/6a0c0e501b7eee50.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175310Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=9dd02094925b7fe841ad3f34c152897e1530d9ee040c5078c5ebcf30628f585d",
+            "text_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/a82c43d748cae80a.txt?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175311Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=e2476e7098af1565a132a06669388aa58504020669169ba465b1aadb1c7795e5"
+        },
+        {
+            "image_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/20e19069de1d763b.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175311Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=f4ff5ce50551d5710ef8263631e5bb5b93ac9c901670f6d8f36cfc4a7f34e6e6",
+            "text_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/f2d08375032fe3be.txt?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175311Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=cd3e3c9e265e5a62f548a6dd51da640c80199f8dcbdd785f42443cce8a20f2f8"
+        },
+        {
+            "image_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/68eacc747e6a0789.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175312Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=0d72e9682a3f4aeaf38cb4e34a74d88f018c83136107629dc9e94374988002c6",
+            "text_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/3fa0525bf67eac9f.txt?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175312Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=ec9207f3a9e911ec0a7470d7e66b59d305ed01e6e58b4485370e3ea141d73821"
+        },
+        {
+            "image_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/378402995c31bd17.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175314Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=f6c36d94e252a1e2bf44af5861c2e4e066d93f9170974961da0c3d4c7e793d61",
+            "text_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/1ccee8d608bd4c4a.txt?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175314Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=4243e47947799d1f9ae5da9dfbaf4efd58d261fae98b2b4987ff40393768c18f"
+        },
+        {
+            "image_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/a8c087e0b82ef682.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175315Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=03ae258e685131eba0d824c79c3cf535702582149713cede8684e976b597b906",
+            "text_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/e74332ff1b4bb01e.txt?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175315Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=d72cc9d1b8f1fd39de9d3661dc788320ca6c30b9b20cf0d3372418f0ba5e2659"
+        },
+        {
+            "image_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/5ec47e83f84a5d13.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175316Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=679e567df611320f0fab8679446873b8783f771b9ebb793292e9213da1b9c51a",
+            "text_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/bba49d5e32a2f04d.txt?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175316Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=3002762686da14fb3069e41a77aab4bbddd68eb9b475fd0db267d9f3778d17e5"
+        },
+        {
+            "image_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/066d161cd25652d1.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175317Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=00b520cca0b10d951d129fee0eed24488f25d35e7a26f31ae360524fa376629a",
+            "text_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/3d416cb6f26d4ba0.txt?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175317Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=f2db572cc561a51f1f16a9f03c19eb1a603cdad52081e77e71cb55fcbf8d26be"
+        },
+        {
+            "image_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/acb4c78eb26ebb25.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175318Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=5c2f3afb82385f44d61515590cda4695bc7c7ca567bdce71ee5fbe42c23ceb29",
+            "text_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/859a9959444cacae.txt?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175318Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=ecd9ae45fdb3e916b77e45c39349df5637c8fb3fd77b5437d76a3ea11577f9de"
+        },
+        {
+            "image_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/739da854acdf544b.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175319Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=0fd83fef31fe73a08191ba9e36448e6d8955bec0215f43b5b92bdbc238dc5f0b",
+            "text_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/6d219e2ae76e2bc4.txt?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175320Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=8da81e2c9f6306b02859d8843c014fec12bb05df0940a2ae0f0620342254e773"
+        },
+        {
+            "image_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/5cdc534356104849.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175320Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=2e955165e8f0043ee46abc97d49701bc21604c1f1e83b762d98cdfe10203c6ad",
+            "text_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/98cd85f58ab42878.txt?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175320Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=1428f3eeaf11f9f693ad4a2e2f61db1e0ebf6f40a53f574893e3ef91fd9d12b9"
+        },
+        {
+            "image_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/0dfcd94c337cc5ab.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175321Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=4a31050845f2e2f6f6b8818b81c2c279f5166f7dbd2df127f8ff57c59f0b64cb",
+            "text_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/5510935c63c1a4fc.txt?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175321Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=22d4e0ed281b6eca933d8a856d2441d67d20db39f9d8bb2743f5af58270bd4b7"
+        },
+        {
+            "image_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/61c198ab538699cc.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175322Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=6fcc6bd45d1a6b78e8bd7368146778fde0ef38dcbc30a317ff92d3bb434dc8f9",
+            "text_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/6cc4e1ba6815457f.txt?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175322Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=4dd18f031fbbcd6ab154ab6ed963d02afcf29ca2ee5f3ed10d0fb6f627467203"
+        },
+        {
+            "image_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/797a24f0e7c5b04c.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175323Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=73c7f756b8d752d2aee1e29d0485f30c5ee675ea07d1af92e70b19047b63b23c",
+            "text_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/1cb33d3ed714df98.txt?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175323Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=8b2a9620cde1b466ae80ad94cd00b2ee25fa6a4f9742f99acdd645141f7e12a5"
+        },
+        {
+            "image_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/a0fb4b6808ebaa67.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175323Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=2ff2753ab9286dec0ce6b49dd81a7ee4b5cc718c596aac667b96b6f17a216557",
+            "text_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/19602d6f2db8841b.txt?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175323Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=d8c659a825586ae02e8357d37e5e97d22ea5fbeb946680e6a6692c46d173945e"
+        },
+        {
+            "image_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/83f6e062bc86373d.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175324Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=fb9a99b26f627a35dbd1ffdb333d28636690702decf49a024bd3ccd28d212bf7",
+            "text_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/3403f0323ad1be94.txt?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175324Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=3cce8bc65093b262fe0e63ab48c7815b39407e9f0171687041683de45491b90b"
+        },
+        {
+            "image_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/3f0b6eb2aa5a38dd.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175325Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=2465779d84551cb96cc29934612155b422bdd6aaa6388358af4e356c34f5e609",
+            "text_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/3b46fa32500e2f4a.txt?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175326Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=49a84b4193b3a8a9323bc013c76fd558223c7bd8cc989abe75770f75d11f9949"
+        },
+        {
+            "image_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/387c3790f23dffd2.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175326Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=64318b57ffc82f6604bc63db9adb152258dfb0549869476eac8a3bab30f51dd1",
+            "text_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/135eea474bef098c.txt?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175327Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=53bfe65d61e34db00c7a7452a36fdb3bc674930d6525453f99c1f4f9bde0014c"
+        },
+        {
+            "image_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/cd0c1c472ff56d56.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175327Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=9556a157dfd84bfec2a377ec3865c9c98b0d87dbf63bdc407e6bac6250044e62",
+            "text_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/6c4cc89dbfc553fc.txt?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175327Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=388dcd119ff846deba694ce02c3debd571c0089669eb07e895ba3df5993d466a"
+        },
+        {
+            "image_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/115b034b3c4dedce.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175328Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=15a995211fa8ca035136bfa179239853590128489975738f659a439231af0abb",
+            "text_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/68fe562519cbe9e8.txt?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175329Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=11d5a86504b8b5e6bb5749ff52bfc1515fdded76f32bf6933d78b9a2a77be6ff"
+        },
+        {
+            "image_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/6e9cebb67e0be6ef.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175329Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=483f9f8e1f9ba4a473c5be0f7077d8897ca33cd054b31ab2cd3e565f07a22fa3",
+            "text_url": "https://s3.eu-central-003.backblazeb2.com/gradients-validator/97eec40cf9c29eba.txt?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=00362e8d6b742200000000002%2F20260220%2Feu-central-003%2Fs3%2Faws4_request&X-Amz-Date=20260220T175330Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=72fdf2ef134c1aa5fea419a22ef45d1351e7c27d09a01162007018a69dff424e"
+        }
+    ],
+    "model_type": "qwen-image",
+    "hotkey_details": [
+        {
+            "hotkey": "5GNP9XWdXKhMv7N494Z9ZR28gafpFfFgsDyW3qhyhagWar2W",
+            "submission_id": "d714d89e-b4f8-440b-9c97-cd32c72bf3dd",
+            "quality_score": 3,
+            "test_loss": 0.07732373302807552,
+            "synth_loss": 0.07732373302807552,
+            "repo": "gradients-io-tournaments/tournament-tourn_fa4363d682790bd4_20260219-1b9dc393-71f9-4691-927e-b8681d295f5c-5GNP9XWd",
+            "rank": 1,
+            "score_reason": "Ranked 1st by test_loss",
+            "offer_response": null
+        },
+        {
+            "hotkey": "5GU4Xkd3dCGTU3s8VLcHGc5wsD5M8XyxDca5yDQhYm1mVXFu",
+            "submission_id": "8c3e879f-7d54-4da4-81b0-544eab383bbf",
+            "quality_score": 0,
+            "test_loss": 0.08959188476801071,
+            "synth_loss": 0.08959188476801071,
+            "repo": "gradients-io-tournaments/tournament-tourn_fa4363d682790bd4_20260219-1b9dc393-71f9-4691-927e-b8681d295f5c-5GU4Xkd3",
+            "rank": 2,
+            "score_reason": "Ranked below top 1 by test_loss",
+            "offer_response": null
+        }
+    ]
+}
